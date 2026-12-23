@@ -1,6 +1,7 @@
+
 printf '.venv/\n__pycache__/\n' > .gitignore
 
-cat > README.md << 'EOF'
+cat > README.md << 'EOF' > .gitignore
 # Sentinel
 
 Monitor de atividades para Linux, em Python.
@@ -14,4 +15,4 @@ Monitor de atividades para Linux, em Python.
     source .venv/bin/activate
     pip install -r requirements.txt
     python src/main.py
-EOF
+EOF > .gitignore
