@@ -4,9 +4,10 @@
 
 Monitor de atividades para Linux, em Python.
 
-## Versão 1.0.0
+## Versão 2.0.0
 - Mostra sistema, CPU e RAM
 - Lista os 10 processos que mais usam RAM
+- Avisa quando um processo novo aparece (Ctrl+C para sair)
 
 ## Como executar a ferramenta
     python -m venv .venv
